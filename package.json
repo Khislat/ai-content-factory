@@ -1,0 +1,19 @@
+{
+  "name": "ai-content-factory",
+  "version": "1.0.0",
+  "description": "This is AI content factory project for Marketing company",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Khislat/ai-content-factory.git"
+  },
+  "author": "Roy",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Khislat/ai-content-factory/issues"
+  },
+  "homepage": "https://github.com/Khislat/ai-content-factory#readme"
+}
